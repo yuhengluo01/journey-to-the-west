@@ -10,4 +10,10 @@ xiyouji
 | 第三回 | 龙宫借宝 · 大闹地府 | [videos/2026-12-04-xyj-ep3-dragon-palace.mp4](videos/2026-12-04-xyj-ep3-dragon-palace.mp4) |
 | 第四回 | 弼马温 · 齐天大圣 | [videos/2026-12-04-xyj-ep4-great-sage.mp4](videos/2026-12-04-xyj-ep4-great-sage.mp4) |
 
+## English version
+
+| Episode | Title | File |
+|---|---|---|
+| 1 | Birth of the Stone Monkey | [videos/2026-12-04-xyj-ep1-stone-monkey-en.mp4](videos/2026-12-04-xyj-ep1-stone-monkey-en.mp4) |
+
 每集的标题、文案和标签见 `videos.json`。
