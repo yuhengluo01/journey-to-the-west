@@ -1,2 +1,12 @@
 # journey-to-the-west
 xiyouji
+
+皮影戏 · 西游记 系列。画面、配乐全部由代码生成，字幕摘自原著。
+
+| 集数 | 标题 | 文件 |
+|---|---|---|
+| 第一回 | 石猴出世 | [videos/2026-12-04-xyj-ep1-stone-monkey.mp4](videos/2026-12-04-xyj-ep1-stone-monkey.mp4) |
+| 第二回 | 拜师学艺 | [videos/2026-12-04-xyj-ep2-apprentice.mp4](videos/2026-12-04-xyj-ep2-apprentice.mp4) |
+| 第三回 | 龙宫借宝 · 大闹地府 | [videos/2026-12-04-xyj-ep3-dragon-palace.mp4](videos/2026-12-04-xyj-ep3-dragon-palace.mp4) |
+
+每集的标题、文案和标签见 `videos.json`。
