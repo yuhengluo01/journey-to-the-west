@@ -10,6 +10,7 @@ xiyouji
 | 第三回 | 龙宫借宝 · 大闹地府 | [videos/2026-12-04-xyj-ep3-dragon-palace.mp4](videos/2026-12-04-xyj-ep3-dragon-palace.mp4) |
 | 第四回 | 弼马温 · 齐天大圣 | [videos/2026-12-04-xyj-ep4-great-sage.mp4](videos/2026-12-04-xyj-ep4-great-sage.mp4) |
 | 第五回 | 偷桃盗丹 | [videos/2026-12-04-xyj-ep5-peaches-elixir.mp4](videos/2026-12-04-xyj-ep5-peaches-elixir.mp4) |
+| 第六回 | 小圣施威降大圣 | [videos/2026-12-05-xyj-ep6-erlang.mp4](videos/2026-12-05-xyj-ep6-erlang.mp4) |
 
 ## English version
 
