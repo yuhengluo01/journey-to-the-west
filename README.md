@@ -14,6 +14,7 @@ xiyouji
 | 第七回 | 八卦炉中逃大圣 · 五行山下定心猿 | [videos/2026-12-05-xyj-ep7-five-elements-mountain.mp4](videos/2026-12-05-xyj-ep7-five-elements-mountain.mp4) |
 | 第八回 | 我佛造经传极乐 · 观音奉旨上长安 | [videos/2026-12-05-xyj-ep8-guanyin-east.mp4](videos/2026-12-05-xyj-ep8-guanyin-east.mp4) |
 | 第九回 | 陈光蕊赴任逢灾 · 江流僧复仇报本 | [videos/2026-12-05-xyj-ep9-jiangliu.mp4](videos/2026-12-05-xyj-ep9-jiangliu.mp4) |
+| 第十回 | 老龙王拙计犯天条 | [videos/2026-12-05-xyj-ep10-dragon-king-wager.mp4](videos/2026-12-05-xyj-ep10-dragon-king-wager.mp4) |
 
 ## English version
 
