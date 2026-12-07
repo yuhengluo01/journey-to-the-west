@@ -17,6 +17,7 @@ xiyouji
 | 第十回 | 老龙王拙计犯天条 | [videos/2026-12-05-xyj-ep10-dragon-king-wager.mp4](videos/2026-12-05-xyj-ep10-dragon-king-wager.mp4) |
 | 第十一回 | 唐太宗地府还魂 | [videos/2026-12-06-xyj-ep11-underworld.mp4](videos/2026-12-06-xyj-ep11-underworld.mp4) |
 | 第十二回 | 还受生唐王遵善果 | [videos/2026-12-06-xyj-ep12-return.mp4](videos/2026-12-06-xyj-ep12-return.mp4) |
+| 第十三回 | 玄奘秉诚建大会 · 观音显象化金蝉 | [videos/2026-12-07-xyj-ep13-guanyin-cassock.mp4](videos/2026-12-07-xyj-ep13-guanyin-cassock.mp4) |
 
 ## English version
 
